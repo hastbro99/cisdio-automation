@@ -1,0 +1,52 @@
+appId: com.kedatech.cisdio.dev
+---
+# - tapOn: CISDIO
+- tapOn: Ordering
+- tapOn: Create Schedule
+- tapOn: Masukkan Tanggal Report
+- tapOn: OKE
+- tapOn: Add New Request
+- tapOn: Pilih Toko
+- doubleTapOn:
+    point: 54%,54% #memilih otomatis toko atas sendiri
+- tapOn: Submit
+- tapOn:
+    text: To Do
+    index: 1
+- tapOn: Check In
+- tapOn:
+    point: 44%,87% # button shuter checkin
+- tapOn: Lanjut ke Tahap Berikutnya
+- tapOn: Lanjut Isi Call Sheet
+- tapOn:
+    text: Tambah Produk
+    index: 1
+
+#input product call sheet toko
+- tapOn: 0 #nama produk 1
+- inputText: 2
+- tapOn:
+    text: 0
+    index: 1 #nama produk 2
+- inputText: 2
+- tapOn: Tambah Produk
+- tapOn: Simpan Call Sheet
+- tapOn: Buat Sales Quotation
+
+#input produk SQ
+- tapOn: Tambah Produk
+- tapOn: 0
+- inputText: 2
+- tapOn:
+    text: 0
+    index: 2
+- inputText: 2
+- tapOn: Tambah Produk
+- tapOn: Konfirmasi SQ
+- tapOn: Konfirmasi SQ Agen
+- tapOn: Selesai
+- tapOn: Check Out
+- tapOn: Check Out
+- doubleTapOn:
+    point: 44%,87% #button shuter checkout
+- tapOn: OK

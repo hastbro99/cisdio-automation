@@ -1,0 +1,15 @@
+appId: com.kedatech.cisdio.dev
+---
+- tapOn: CISDIO
+- tapOn: Pilih Database
+- tapOn: CKM DEV
+- tapOn:
+    text: email
+    index: 1
+- inputText: JKT080
+- pressKey: Enter
+- tapOn:
+    text: password
+    index: 1
+- inputText: 1234
+- pressKey: Enter
